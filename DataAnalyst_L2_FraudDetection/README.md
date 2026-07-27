@@ -1,8 +1,8 @@
-\# Credit Card Fraud Detection
+**Credit Card Fraud Detection**
 
 
 
-\## Objective
+ **Objective**
 
 
 
@@ -10,7 +10,7 @@ Develop a machine learning pipeline to detect fraudulent credit card transaction
 
 
 
-\## Technologies Used
+\ **Technologies Used**
 
 
 
@@ -32,7 +32,7 @@ Develop a machine learning pipeline to detect fraudulent credit card transaction
 
 
 
-\## Machine Learning Models
+\ **Machine Learning Models**
 
 
 
@@ -42,7 +42,7 @@ Develop a machine learning pipeline to detect fraudulent credit card transaction
 
 
 
-\## Evaluation Metrics
+\ **Evaluation Metrics**
 
 
 
@@ -56,7 +56,7 @@ Develop a machine learning pipeline to detect fraudulent credit card transaction
 
 
 
-\## Dataset
+\ **Dataset**
 
 
 
@@ -64,7 +64,7 @@ Credit Card Fraud Detection Dataset from Kaggle.
 
 
 
-\## Results
+\ **Results**
 
 
 
@@ -72,7 +72,7 @@ Random Forest achieved the best overall performance with high Precision, Recall,
 
 
 
-\## Future Improvements
+\ **Future Improvements**
 
 
 
@@ -82,5 +82,5 @@ Random Forest achieved the best overall performance with high Precision, Recall,
 
 \- Real-time fraud detection using streaming systems
 
-\- Model deployment using Flask/FastAPI
+\- Model deployment using Flask/FastAPI 
 
